@@ -53,7 +53,6 @@ double cube_sum(int N, string schedule) {
         #pragma omp parallel for reduction(+:sum)
         CUBE
     }
-
     return h * h * h * sum;
 }
 
@@ -73,7 +72,6 @@ double conus_sum(int N, string schedule) {
         #pragma omp parallel for reduction(+:sum)
         CONUS
     }
-
     return h * h * h * sum;
 }
 
